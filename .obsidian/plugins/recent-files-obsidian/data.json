@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "11-24",
+      "path": "Daily/2026/11/11-24.md"
+    },
+    {
       "basename": "07 작업·의사결정 로그",
       "path": "1. Project/코드리뷰 하네스/초기 기획/07 작업·의사결정 로그.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "배포의 push와 pull",
       "path": "2. Area/스위프/개발/cicd/배포의 push와 pull.md"
-    },
-    {
-      "basename": "배포 틀깨기",
-      "path": "2. Area/스위프/개발/cicd/배포 틀깨기.md"
     }
   ],
   "omittedPaths": [],
