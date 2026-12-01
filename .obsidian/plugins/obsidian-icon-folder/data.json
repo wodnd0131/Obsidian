@@ -45,15 +45,15 @@
   "3. Resource/우아한 테크 코스": "LiAnchor",
   "3. Resource/독서": "LiAlbum",
   "3. Resource/독서/전공 도서/객체지향의 오해와 진실": "FarObjectGroup",
-  "1. Project/개발/JAVA": "FabJava",
-  "1. Project/개발/Kafka": "SiApachekafka",
-  "1. Project/개발/Network": "LiNetwork",
-  "1. Project/개발/SpringBoot": "SiSpring",
-  "1. Project/개발": "LiBaby",
   "1. Project/취업 준비": "LiBookMarked",
-  "1. Project/AI": "SiRobotframework",
   "3. Resource/SCG 코드 리뷰": "LiAudioLines",
   "3. Resource/Project Management": "LiAlarmCheck",
   "3. Resource/Git": "SiGit",
-  "1. Project/코딩 테스트": "LiTestTube"
+  "1. Project/코딩 테스트": "LiTestTube",
+  "2. Area/개발": "LiBaby",
+  "2. Area/개발/JAVA": "FabJava",
+  "2. Area/개발/Network": "LiNetwork",
+  "2. Area/개발/Kafka": "SiApachekafka",
+  "2. Area/개발/SpringBoot": "SiSpring",
+  "2. Area/AI": "SiRobotframework"
 }
