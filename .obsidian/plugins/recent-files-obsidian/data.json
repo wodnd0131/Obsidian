@@ -1,6 +1,14 @@
 {
   "recentFiles": [
     {
+      "basename": "무제",
+      "path": "1. Project/취업 준비/면접 준비/무제.md"
+    },
+    {
+      "basename": "@Transactional",
+      "path": "2. Area/개발/SpringBoot/Spring/Transaction/@Transactional.md"
+    },
+    {
       "basename": "기술 스택이 다른 분과 팀원이 되면 어떻게 하실 건지",
       "path": "1. Project/취업 준비/커멘트/인적성/기술 스택이 다른 분과 팀원이 되면 어떻게 하실 건지.md"
     },
@@ -191,14 +199,6 @@
     {
       "basename": "무제",
       "path": "1. Project/취업 준비/커멘트/인적성/무제.md"
-    },
-    {
-      "basename": "성격 장단점 특이사항등",
-      "path": "1. Project/취업 준비/커멘트/인적성/성격 장단점 특이사항등.md"
-    },
-    {
-      "basename": "함께 일하기 힘든 유형",
-      "path": "1. Project/취업 준비/커멘트/인적성/함께 일하기 힘든 유형.md"
     }
   ],
   "omittedPaths": [],
