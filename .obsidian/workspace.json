@@ -28,13 +28,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1. Project/취업 준비/포스트매스 면접 준비/질문/A3. 격리 수준.md",
+                "file": "1. Project/취업 준비/포스트매스 면접 준비/자기소개.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "A3. 격리 수준"
+              "title": "자기소개"
             }
           }
         ],
@@ -222,10 +222,11 @@
   },
   "active": "97222ea8ef921ce6",
   "lastOpenFiles": [
-    "1. Project/취업 준비/포스트매스 면접 준비/질문/A2. Lost Update.md",
-    "1. Project/취업 준비/포스트매스 면접 준비/질문/A1. Pickeat 결과 생성 동시성.md",
-    "1. Project/취업 준비/포스트매스 면접 준비/질문/A3. 격리 수준.md",
     "1. Project/취업 준비/포스트매스 면접 준비/질문/포폴 기반 문제 정리.md",
+    "1. Project/취업 준비/포스트매스 면접 준비/락을 걸었는데 왜 안전하지 않았을까 — Pickeat 동시 결과 요청 트러블슈팅.md",
+    "1. Project/취업 준비/포스트매스 면접 준비/질문/A3. 격리 수준.md",
+    "1. Project/취업 준비/포스트매스 면접 준비/질문/A1. Pickeat 결과 생성 동시성.md",
+    "1. Project/취업 준비/포스트매스 면접 준비/질문/A2. Lost Update.md",
     "1. Project/취업 준비/이력서/이력서 v4 기반 면접 질문 리스트.md",
     "1. Project/취업 준비/소스들/더 나은 이상 탐지를 위한 여정- 서버부터 서비스 그리고 문화까지.md",
     "1. Project/취업 준비/소스들/버저닝 인터셉터.md",
@@ -243,7 +244,6 @@
     "1. Project/취업 준비/커멘트/인적성/1분 자기소개와 마지막 어필.md",
     "1. Project/취업 준비/커멘트/인적성/힘들었던,어려웠던 경험.md",
     "1. Project/취업 준비/커멘트/인적성/페어, 코드 리뷰 방식.md",
-    "1. Project/취업 준비/포스트매스 면접 준비/락을 걸었는데 왜 안전하지 않았을까 — Pickeat 동시 결과 요청 트러블슈팅.md",
     "1. Project/취업 준비/포스트매스 면접 준비/자기소개.md",
     "1. Project/취업 준비/포스트매스 면접 준비/질문",
     "2. Area/개발/SpringBoot/Spring/Transaction/@Transactional.md",
