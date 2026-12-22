@@ -1,8 +1,16 @@
 {
   "recentFiles": [
     {
+      "basename": "락을 걸었는데 왜 안전하지 않았을까 — Pickeat 동시 결과 요청 트러블슈팅",
+      "path": "1. Project/취업 준비/포스트매스 면접 준비/락을 걸었는데 왜 안전하지 않았을까 — Pickeat 동시 결과 요청 트러블슈팅.md"
+    },
+    {
       "basename": "A1. Pickeat 결과 생성 동시성",
       "path": "1. Project/취업 준비/포스트매스 면접 준비/질문/A1. Pickeat 결과 생성 동시성.md"
+    },
+    {
+      "basename": "자기소개",
+      "path": "1. Project/취업 준비/포스트매스 면접 준비/자기소개.md"
     },
     {
       "basename": "A3. 격리 수준",
@@ -13,16 +21,8 @@
       "path": "1. Project/취업 준비/포스트매스 면접 준비/질문/A2. Lost Update.md"
     },
     {
-      "basename": "락을 걸었는데 왜 안전하지 않았을까 — Pickeat 동시 결과 요청 트러블슈팅",
-      "path": "1. Project/취업 준비/포스트매스 면접 준비/락을 걸었는데 왜 안전하지 않았을까 — Pickeat 동시 결과 요청 트러블슈팅.md"
-    },
-    {
       "basename": "포폴 기반 문제 정리",
       "path": "1. Project/취업 준비/포스트매스 면접 준비/질문/포폴 기반 문제 정리.md"
-    },
-    {
-      "basename": "자기소개",
-      "path": "1. Project/취업 준비/포스트매스 면접 준비/자기소개.md"
     },
     {
       "basename": "@Transactional",
