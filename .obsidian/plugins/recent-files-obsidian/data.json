@@ -1,24 +1,20 @@
 {
   "recentFiles": [
     {
-      "basename": "무제",
-      "path": "1. Project/취업 준비/포스트매스 면접 준비/질문/무제.md"
-    },
-    {
       "basename": "자기소개",
       "path": "1. Project/취업 준비/포스트매스 면접 준비/자기소개.md"
     },
     {
+      "basename": "B1~B8 관측·인프라 모의 답변",
+      "path": "1. Project/취업 준비/포스트매스 면접 준비/질문/B1~B8 관측·인프라 모의 답변.md"
+    },
+    {
+      "basename": "무제",
+      "path": "1. Project/흠/무제.md"
+    },
+    {
       "basename": "포폴 기반 문제 정리",
       "path": "1. Project/취업 준비/포스트매스 면접 준비/질문/포폴 기반 문제 정리.md"
-    },
-    {
-      "basename": "락을 걸었는데 왜 안전하지 않았을까 — Pickeat 동시 결과 요청 트러블슈팅",
-      "path": "1. Project/취업 준비/포스트매스 면접 준비/락을 걸었는데 왜 안전하지 않았을까 — Pickeat 동시 결과 요청 트러블슈팅.md"
-    },
-    {
-      "basename": "A3. 격리 수준",
-      "path": "1. Project/취업 준비/포스트매스 면접 준비/질문/A3. 격리 수준.md"
     },
     {
       "basename": "A1. Pickeat 결과 생성 동시성",
@@ -27,6 +23,18 @@
     {
       "basename": "A2. Lost Update",
       "path": "1. Project/취업 준비/포스트매스 면접 준비/질문/A2. Lost Update.md"
+    },
+    {
+      "basename": "A3. 격리 수준",
+      "path": "1. Project/취업 준비/포스트매스 면접 준비/질문/A3. 격리 수준.md"
+    },
+    {
+      "basename": "S3 이미지 업로드 파이프라인",
+      "path": "1. Project/취업 준비/포스트매스 면접 준비/질문/S3 이미지 업로드 파이프라인.md"
+    },
+    {
+      "basename": "락을 걸었는데 왜 안전하지 않았을까 — Pickeat 동시 결과 요청 트러블슈팅",
+      "path": "1. Project/취업 준비/포스트매스 면접 준비/락을 걸었는데 왜 안전하지 않았을까 — Pickeat 동시 결과 요청 트러블슈팅.md"
     },
     {
       "basename": "이력서 v4 기반 면접 질문 리스트",
@@ -191,14 +199,6 @@
     {
       "basename": "5주차 - 이분탐색",
       "path": "1. Project/코딩 테스트/루퍼스-스터디/5주차 - 이분탐색.md"
-    },
-    {
-      "basename": "2주차 - 완전 탐색",
-      "path": "1. Project/코딩 테스트/루퍼스-스터디/2주차 - 완전 탐색.md"
-    },
-    {
-      "basename": "09-29",
-      "path": "Daily/2026/09/09-29.md"
     }
   ],
   "omittedPaths": [],
