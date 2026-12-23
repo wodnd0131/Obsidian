@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "무제",
+      "path": "1. Project/취업 준비/포스트매스 면접 준비/질문/무제.md"
+    },
+    {
       "basename": "자기소개",
       "path": "1. Project/취업 준비/포스트매스 면접 준비/자기소개.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "09-29",
       "path": "Daily/2026/09/09-29.md"
-    },
-    {
-      "basename": "Enum Class",
-      "path": "2. Area/개발/JAVA/CS/자료구조/Enum Class.md"
     }
   ],
   "omittedPaths": [],
