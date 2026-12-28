@@ -1,3 +1,10 @@
+---
+유형: 프로젝트
+주제: Infra
+상태: 완료
+tags:
+  - CICD
+---
 먼저 짚어야 할 게 하나 있어. 이전 GH Actions에서 `cd` job이 `runs-on: [self-hosted, dev]`로 별도의 self-hosted runner를 썼던 이유는, 배포 대상 EC2(dev 서버)에 직접 셸 명령(`docker-compose 복사`, `backup_db.sh`, `deploy.sh`)을 실행해야 했기 때문이야. 
 
 Jenkins로 넘어가면 이 구분 자체가 의미가 없어져 — Jenkins는 애초에 전체가 self-hosted이기 때문에, "self-hosted runner를 안 쓴다"는 표현이 성립하려면 사실상 Jenkins Controller가 배포 대상 EC2와 같은 머신 위에서 동작해야 한다는 뜻이 돼. 

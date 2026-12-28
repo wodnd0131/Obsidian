@@ -1,3 +1,10 @@
+---
+유형: 개념
+주제: Spring
+상태: 완료
+tags:
+  - 요청처리
+---
 # 필터(Filter) vs 인터셉터(Interceptor) — 왜 두 개인가
 
 ---

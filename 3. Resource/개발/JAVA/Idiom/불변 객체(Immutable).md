@@ -1,4 +1,11 @@
-#Java/Idiom  #Status/진행
+---
+유형: 개념
+주제: OOP
+상태: 진행
+tags:
+  - 객체지향
+  - 불변성
+---
 ## 1. Problem First
 
 ```java

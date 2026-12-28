@@ -1,4 +1,10 @@
-#Java/Pattern #Status/완료 
+---
+유형: 개념
+주제: OOP
+상태: 완료
+tags:
+  - 디자인패턴
+---
 ### 뭔가
 
 1996년 Sun Microsystems가 정의한 Java 컴포넌트 명세(JSR-beans)다. 

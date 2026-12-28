@@ -1,4 +1,10 @@
-
+---
+유형: 프로젝트
+주제: OOP
+상태: 완료
+tags:
+  - 코드리뷰
+---
 # SCG란?
 https://outgoing-headlight-814.notion.site/SCG-2ffc08f253478088a7c7ca6ba6efcd92
 ## ✔️ SCG 소개

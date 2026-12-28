@@ -10,7 +10,8 @@
     "minimal-cards",
     "extended-colorschemes",
     "its-frontmatter",
-    "obsidian-cursor-css"
+    "obsidian-cursor-css",
+    "hide-properties-in-reading"
   ],
   "baseFontSize": 16,
   "nativeMenus": false,

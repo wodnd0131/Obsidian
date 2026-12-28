@@ -8,7 +8,7 @@
   "focusNewTab": true,
   "showUnsupportedFiles": false,
   "openBehavior": "daily",
-  "defaultViewMode": "source",
+  "defaultViewMode": "preview",
   "showLineNumber": false,
   "pdfExportSettings": {
     "pageSize": "Letter",

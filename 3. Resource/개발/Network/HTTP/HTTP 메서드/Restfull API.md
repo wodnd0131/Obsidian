@@ -1,3 +1,11 @@
+---
+유형: 개념
+주제: Network
+상태: 완료
+tags:
+  - HTTP
+  - API설계
+---
 # REST API
 
 ---

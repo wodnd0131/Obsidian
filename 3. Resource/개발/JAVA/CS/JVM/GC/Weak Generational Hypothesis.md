@@ -1,5 +1,11 @@
-#CS/JVM/Memory #CS/JVM/GC #Status/완료  
-
+---
+유형: 개념
+주제: Java
+상태: 완료
+tags:
+  - JVM
+  - GC
+---
 David Ungar와 Paul R. Wilson의 연구에서 나왔다.
 
 - **David Ungar (1984)** — Generation Scavenging 논문에서 세대형 GC를 처음 제안하면서 이 관찰을 근거로 제시

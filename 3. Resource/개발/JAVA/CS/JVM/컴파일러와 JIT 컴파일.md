@@ -1,4 +1,10 @@
-#CS/CPU #CS/JVM #Status/완료
+---
+유형: 개념
+주제: Java
+상태: 완료
+tags:
+  - JVM
+---
 ## 1. Problem First
 
 두 개의 문제가 있다.

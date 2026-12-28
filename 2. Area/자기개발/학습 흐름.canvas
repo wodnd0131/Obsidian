@@ -1,0 +1,124 @@
+{
+ "nodes": [
+  {
+   "id": "a",
+   "type": "text",
+   "text": "# 1. 고르기\n[[홈]]에서 **다음 한 가지**를 하나만 고릅니다.",
+   "x": 0,
+   "y": 0,
+   "width": 620,
+   "height": 170,
+   "color": "1"
+  },
+  {
+   "id": "b",
+   "type": "text",
+   "text": "# 2. 적기\n[오늘 노트](obsidian://daily)에 할 일을 3개까지 적습니다.",
+   "x": 700,
+   "y": 0,
+   "width": 620,
+   "height": 170,
+   "color": "1"
+  },
+  {
+   "id": "g",
+   "type": "group",
+   "label": "3. 하나만 하기",
+   "x": 0,
+   "y": 270,
+   "width": 1320,
+   "height": 280,
+   "color": "4"
+  },
+  {
+   "id": "c1",
+   "type": "text",
+   "text": "## 공룡책\n10쪽 사진 보내기 → 질문에 답하기 → **\"기록해줘\"**\n\n[[공룡책 채팅 프롬프트|시작 문구 열기]]",
+   "x": 20,
+   "y": 290,
+   "width": 305,
+   "height": 240,
+   "color": "4"
+  },
+  {
+   "id": "c2",
+   "type": "text",
+   "text": "## 복습\n`Ctrl+P` → `Spaced Repetition` → 카드 3문제\n\n[[복습|복습 목록 열기]]",
+   "x": 345,
+   "y": 290,
+   "width": 305,
+   "height": 240,
+   "color": "6"
+  },
+  {
+   "id": "c3",
+   "type": "text",
+   "text": "## 업무\n회사에서 배운 것을 `업무 학습` 템플릿으로 쓰기\n\n[[업무|업무 노트 열기]]",
+   "x": 670,
+   "y": 290,
+   "width": 305,
+   "height": 240,
+   "color": "5"
+  },
+  {
+   "id": "c4",
+   "type": "text",
+   "text": "## 블로그\n글감 하나를 골라 한 문단만 쓰기\n\n[[2. Area/블로그/블로그|블로그 열기]]",
+   "x": 995,
+   "y": 290,
+   "width": 305,
+   "height": 240,
+   "color": "2"
+  },
+  {
+   "id": "d",
+   "type": "text",
+   "text": "# 4. 마치기\n오늘 노트에 **배운 것 한 줄**을 남깁니다.",
+   "x": 0,
+   "y": 650,
+   "width": 620,
+   "height": 170,
+   "color": "1"
+  },
+  {
+   "id": "e",
+   "type": "text",
+   "text": "# 5. 맡기기 (일주일에 한 번)\n태그는 [[태그 정리|Claude에게 맡깁니다]].",
+   "x": 700,
+   "y": 650,
+   "width": 620,
+   "height": 170,
+   "color": "3"
+  }
+ ],
+ "edges": [
+  {
+   "id": "ab",
+   "fromNode": "a",
+   "fromSide": "right",
+   "toNode": "b",
+   "toSide": "left"
+  },
+  {
+   "id": "bg",
+   "fromNode": "b",
+   "fromSide": "bottom",
+   "toNode": "g",
+   "toSide": "top"
+  },
+  {
+   "id": "gd",
+   "fromNode": "g",
+   "fromSide": "bottom",
+   "toNode": "d",
+   "toSide": "top"
+  },
+  {
+   "id": "de",
+   "fromNode": "d",
+   "fromSide": "right",
+   "toNode": "e",
+   "toSide": "left"
+  }
+ ]
+}

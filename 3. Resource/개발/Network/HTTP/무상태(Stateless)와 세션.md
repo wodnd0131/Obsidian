@@ -1,4 +1,11 @@
-#Network/HTTP/Security #Network/HTTP #Network/JWT
+---
+유형: 개념
+주제: Network
+상태: 완료
+tags:
+  - HTTP
+  - 쿠키와세션
+---
 ## 1. Problem First
 
 ### 무상태성이란 정확히 무엇인가

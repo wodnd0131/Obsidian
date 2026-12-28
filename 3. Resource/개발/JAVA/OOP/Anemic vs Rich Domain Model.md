@@ -1,5 +1,10 @@
-#OOP/Rich_Domain #Status/완료
-
+---
+유형: 개념
+주제: OOP
+상태: 완료
+tags:
+  - 객체지향
+---
 ### Anemic Domain Model (빈약한 도메인 모델)
 
 객체가 **데이터만 들고 있고, 행위(로직)는 Service 계층에 있는** 구조.

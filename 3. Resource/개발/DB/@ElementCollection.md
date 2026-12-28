@@ -1,3 +1,10 @@
+---
+유형: 개념
+주제: DB
+상태: 완료
+tags:
+  - JPA
+---
 ## `@ElementCollection`
 
 `Set<UserRole>` 같은 **컬렉션을 별도 테이블로 분리**하는 어노테이션.

@@ -1,4 +1,11 @@
-#Network/HTTP/Security #Network/HTTP #Network/JWT
+---
+유형: 개념
+주제: Network
+상태: 완료
+tags:
+  - 쿠키와세션
+  - JWT
+---
 ## 먼저 — [[JWT]]는 암호화된 쿠키가 아니다
 
 이 오해를 먼저 짚고 가야 한다.

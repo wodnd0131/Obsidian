@@ -1,4 +1,12 @@
-#CS/CPU #CS/JVM/Thread #Status/완료 
+---
+유형: 개념
+주제: Java
+상태: 완료
+tags:
+  - 동시성
+  - JVM
+  - 스레드
+---
 ## 1. Problem First
 멀티스레드 환경에서 공유 변수를 수정하는 가장 단순한 방법은 락이다.
 

@@ -1,5 +1,11 @@
-#SpringBoot/Tomcat
-
+---
+유형: 개념
+주제: Spring
+상태: 완료
+tags:
+  - Tomcat
+  - 요청처리
+---
 ## 1. Problem First
 
 ### 컨트롤러가 여러 개일 때 요청을 어떻게 분배하는가

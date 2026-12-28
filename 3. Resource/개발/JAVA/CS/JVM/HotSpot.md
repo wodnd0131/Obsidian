@@ -1,4 +1,10 @@
-#CS/JVM #Status/완료 
+---
+유형: 개념
+주제: Java
+상태: 완료
+tags:
+  - JVM
+---
 ## 1. Problem First
 
 [[JVM|JVM]]은 명세(specification)다. Java 코드가 어떻게 동작해야 하는지를 정의한 문서다. 명세만 있으면 실제로 실행이 안 된다. 구현체가 필요하다.

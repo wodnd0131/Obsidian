@@ -1,5 +1,10 @@
-#Java/Idiom #CS/JVM  #Status/완료 
-
+---
+유형: 개념
+주제: Java
+상태: 완료
+tags:
+  - Java기초
+---
 # 1. Problem First
 
 ```java

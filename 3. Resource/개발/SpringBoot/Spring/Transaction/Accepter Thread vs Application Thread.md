@@ -1,3 +1,11 @@
+---
+유형: 개념
+주제: Spring
+상태: 완료
+tags:
+  - 스레드
+  - Tomcat
+---
 - **JVM/OS 관점**: 셋 다 동일한 `java.lang.Thread`, 동일한 native thread(리눅스 LWP). 차이 없음
 - **역할 관점**: Acceptor(연결 수락) / Poller(I/O 이벤트 감지) / Worker(요청 처리)로 분리
 - **"애플리케이션 스레드"**: 네가 코드(`@Controller`, `@Service`)에서 실제로 마주치는 스레드 = **Worker 스레드** = 개발자가 `server.tomcat.threads.max`로 양 조절하는 풀

@@ -1,3 +1,10 @@
+---
+유형: 커리어
+주제: 커리어
+상태: 완료
+tags:
+  - 면접
+---
 https://news.hada.io/weekly/202617?utm_source=weekly&utm_medium=email&utm_campaign=202617
 https://codex.epril.com/rethinking-effective-learning-for-developers-in-ai-era
 

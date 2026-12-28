@@ -1,4 +1,10 @@
-#git #Status/완료 
+---
+유형: 개념
+주제: 협업
+상태: 완료
+tags:
+  - Git
+---
 # SVN
 **Apache Subversion**의 약자로, 2000년대 초에 CVS(더 오래된 VCS)의 단점을 개선하려고 만든 버전 관리 시스템이야.
 

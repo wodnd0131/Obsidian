@@ -1,5 +1,11 @@
-#Network/HTTP/Streaming  #AI/MCP 
-
+---
+유형: 개념
+주제: Network
+상태: 완료
+tags:
+  - HTTP
+  - MCP
+---
 > 현재 글은, MCP 환경에서 요구되는 Streamable HTTP를 정리함.
 ## SSE가 실제로 필요한 MCP 서버 종류
 

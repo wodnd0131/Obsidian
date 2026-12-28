@@ -1,3 +1,11 @@
+---
+유형: 개념
+주제: Network
+상태: 완료
+tags:
+  - 캐시
+  - 프록시와CDN
+---
 # CDN 동작 원리 (CloudFront)
 
 ---

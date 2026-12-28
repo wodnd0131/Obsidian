@@ -1,5 +1,10 @@
-
-
+---
+유형: 프로젝트
+주제: Network
+상태: 완료
+tags:
+  - OAuth
+---
 ## Context
 MVP 앱 배포를 앞두고 있고, Apple은 "Sign in with Apple"을 지원하는 앱에 대해 **앱 내 계정 삭제 시 Apple 계정 연결도 함께 해제(revoke)**하도록 요구한다(App Store Review Guideline 5.1.1(v)). 현재 회원탈퇴(`UserService.deleteUser`)는 로컬 DB 삭제만 수행하고 Apple 쪽 연결 해제는 하지 않는다.
 

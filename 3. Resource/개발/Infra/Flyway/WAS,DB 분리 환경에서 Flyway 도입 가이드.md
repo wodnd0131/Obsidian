@@ -1,3 +1,10 @@
+---
+유형: 개념
+주제: Infra
+상태: 완료
+tags:
+  - 데이터관리
+---
 ## 1. 아키텍처 개요
 ![[assets/WAS,DB 분리 환경에서 Flyway 도입 가이드/WAS,DB 분리 환경에서 Flyway 도입 가이드-1.png]]
 

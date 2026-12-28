@@ -1,3 +1,10 @@
+---
+유형: 개념
+주제: Network
+상태: 완료
+tags:
+  - 직렬화
+---
 # Jackson ObjectMapper — 내부 동작과 설계 근거
 
 ---

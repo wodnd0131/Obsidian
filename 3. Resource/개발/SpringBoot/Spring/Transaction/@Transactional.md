@@ -1,3 +1,10 @@
+---
+유형: 개념
+주제: Spring
+상태: 완료
+tags:
+  - 트랜잭션
+---
 # Spring `@Transactional` 내부 동작 — AOP 프록시
 
 ---

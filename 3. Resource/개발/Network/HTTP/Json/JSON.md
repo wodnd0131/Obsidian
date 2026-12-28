@@ -1,3 +1,10 @@
+---
+유형: 개념
+주제: Network
+상태: 완료
+tags:
+  - 직렬화
+---
 JSON(JavaScript Object Notation)은 데이터를 표현하는 텍스트 형식이다.
 
 ---

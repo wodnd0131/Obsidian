@@ -1,4 +1,10 @@
-#CS/CPU #CS/JVM #Status/보충 
+---
+유형: 개념
+주제: Java
+상태: 진행
+tags:
+  - JVM
+---
 ## 1. Problem First
 
 CPU는 기계어만 실행할 수 있다.

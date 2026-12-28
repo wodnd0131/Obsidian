@@ -1,3 +1,11 @@
+---
+유형: 개념
+주제: DB
+상태: 완료
+tags:
+  - 인덱스
+  - MySQL
+---
 # B-Tree와 MySQL 인덱싱
 
 ## 1. Problem First

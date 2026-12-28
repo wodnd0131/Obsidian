@@ -1,5 +1,12 @@
-#Java/Pattern   #SpringBoot 
-
+---
+유형: 개념
+주제: Spring
+상태: 완료
+tags:
+  - 디자인패턴
+  - Tomcat
+  - 요청처리
+---
 ## 전체 지도 먼저
 
 ```

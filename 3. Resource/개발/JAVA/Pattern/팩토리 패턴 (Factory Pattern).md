@@ -1,4 +1,10 @@
-#Java/Pattern/GoF #Status/완료  
+---
+유형: 개념
+주제: OOP
+상태: 완료
+tags:
+  - 디자인패턴
+---
 # 1. Problem First
 
 ```java

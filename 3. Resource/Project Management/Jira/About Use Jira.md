@@ -1,3 +1,10 @@
+---
+유형: 개념
+주제: 협업
+상태: 완료
+tags:
+  - 프로젝트관리
+---
 ![[assets/About Use Jira/About Use Jira-1.png]]
 # 요약
 

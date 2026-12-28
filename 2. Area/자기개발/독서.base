@@ -23,6 +23,7 @@ views:
     filters:
       and:
         - note["유형"] == "독서"
+        - note["책"] == "공룡책"
     order:
       - file.name
       - note.책

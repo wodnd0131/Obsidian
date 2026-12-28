@@ -1,4 +1,10 @@
-#CS/Type/Primitive #CS/Type/Wrapper #Status/진행
+---
+유형: 개념
+주제: Java
+상태: 진행
+tags:
+  - Java기초
+---
 ## primitive가 값 그 자체인 이유
 
 ### JVM 타입 시스템의 설계 결정

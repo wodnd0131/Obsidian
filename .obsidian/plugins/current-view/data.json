@@ -1,0 +1,38 @@
+{
+  "debounceTimeout": 300,
+  "customFrontmatterKey": "보기",
+  "ignoreAlreadyOpen": false,
+  "ignoreForceViewAll": false,
+  "folderRules": [
+    {
+      "path": "Daily",
+      "mode": "보기: live"
+    },
+    {
+      "path": "2. Area/업무",
+      "mode": "보기: live"
+    },
+    {
+      "path": "2. Area/블로그",
+      "mode": "보기: live"
+    },
+    {
+      "path": "Templates",
+      "mode": "보기: live"
+    }
+  ],
+  "explicitFileRules": [],
+  "filePatterns": [
+    {
+      "pattern": "홈.md",
+      "mode": "보기: live"
+    }
+  ],
+  "tagRules": [],
+  "showExplorerIcons": false,
+  "showLockNotifications": true,
+  "iconReading": "book-open",
+  "iconLive": "pen-tool",
+  "iconSource": "code",
+  "frontmatterChangeReload": "notify"
+}

@@ -1,4 +1,11 @@
-#OOP/Entitiy #Status/보충 
+---
+유형: 개념
+주제: OOP
+상태: 진행
+tags:
+  - JPA
+  - 객체지향
+---
 # Entity는 가변적인가?
 
 **1. Problem First**

@@ -1,4 +1,10 @@
-#SpringBoot/Tomcat 
+---
+유형: 개념
+주제: Spring
+상태: 완료
+tags:
+  - Tomcat
+---
 # Coyote — Tomcat의 커넥터 모듈
 
 ## 1. Problem First

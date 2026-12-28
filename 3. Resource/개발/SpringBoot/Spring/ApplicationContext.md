@@ -1,3 +1,10 @@
+---
+유형: 개념
+주제: Spring
+상태: 완료
+tags:
+  - DI
+---
 # ApplicationContext — IoC 컨테이너의 실체
 
 ---

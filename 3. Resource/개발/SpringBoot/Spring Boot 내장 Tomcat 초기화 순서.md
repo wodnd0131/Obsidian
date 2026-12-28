@@ -1,3 +1,11 @@
+---
+유형: 개념
+주제: Spring
+상태: 완료
+tags:
+  - Tomcat
+  - SpringBoot
+---
 ## 1. Problem First
 
 ### `java -jar app.jar` 한 줄로 서버가 뜬다 — 실제로 무슨 일이 일어나는가

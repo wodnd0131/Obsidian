@@ -1,3 +1,10 @@
+---
+유형: 개념
+주제: Network
+상태: 완료
+tags:
+  - 웹보안
+---
 ## 1. Problem First — CORS가 없었을 때 어떤 일이 생기나
 
 ### 동일 출처 정책(Same-Origin Policy)이 먼저다

@@ -1,5 +1,10 @@
-#Java/자료구조/Collections #Status/진행
-
+---
+유형: 개념
+주제: Java
+상태: 진행
+tags:
+  - 컬렉션
+---
 # 내부 함수
 
 ## 1. Collections.shuffle()

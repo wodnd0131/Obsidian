@@ -1,4 +1,10 @@
-#SpringBoot/Spring
+---
+유형: 개념
+주제: Spring
+상태: 완료
+tags:
+  - 요청처리
+---
 ```
 [TCP 연결]
 Connector가 포트 Listen

@@ -1,3 +1,10 @@
+---
+유형: 개념
+주제: AI
+상태: 완료
+tags:
+  - RAG
+---
 먼저 `SimpleVectorStore` + 문자열 문서 몇 개로 RAG가 도는지 확인하고, 작동하면 실제 문서 파일을 `DocumentReader`/`TokenTextSplitter`로 적재하는 ETL 단계를 붙이고, 마지막에 운영용 벡터 DB(PGVector 등)로 교체하는 순서입니다.
 
 # 백터 DB

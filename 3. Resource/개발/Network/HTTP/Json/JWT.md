@@ -1,4 +1,10 @@
-#Network/HTTP/Security #Network/HTTP #Network/JWT
+---
+유형: 개념
+주제: Network
+상태: 완료
+tags:
+  - JWT
+---
 # JWT (JSON Web Token)
 
 ## 1. Problem First

@@ -8,23 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "98dd0490af648e10",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "3. Resource/개발/OS/공룡책/Operating System Concepts 학습 가이드 (1~15장).md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Operating System Concepts 학습 가이드 (1~15장)"
-            }
-          },
-          {
             "id": "887b3ed7d7d3b078",
             "type": "leaf",
             "state": {
@@ -40,9 +23,25 @@
               "icon": "lucide-file",
               "title": "홈"
             }
+          },
+          {
+            "id": "37c10e79e4ccfe40",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "홈.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "홈"
+            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -286,46 +285,46 @@
   },
   "active": "f7bc82a1c676951e",
   "lastOpenFiles": [
-    "3. Resource/개발/OS/공룡책/Operating System Concepts 학습 가이드 (1~15장).md",
     "2. Area/자기개발/지도.canvas",
-    "Templates/개념 정리.md",
-    "Templates/블로그.md",
-    "Templates/업무 학습.md",
+    "2. Area/자기개발/태그 정리.md",
+    "2. Area/자기개발/학습 흐름.canvas",
+    "홈.md",
+    "Templates/DATE_TAMPLATE.md",
+    "Daily/2026/12/12-28.md",
     "Templates/독서.md",
+    "Templates/개념 정리.md",
+    "Templates/업무 학습.md",
+    "Templates/블로그.md",
+    "2. Area/블로그/락을 걸었는데 왜 안전하지 않았을까.md",
+    "2. Area/블로그/로그에서 중복을 걷어낸 과정.md",
+    "1. Project/코딩 테스트/알고리즘/수학적 지식.md",
+    "1. Project/코딩 테스트/루퍼스-스터디/9주차 - Tree.md",
+    "1. Project/코딩 테스트/루퍼스-스터디/8주차 - DFS,BFS,다익스트라.md",
+    "1. Project/코딩 테스트/루퍼스-스터디/7주차 - DP.md",
+    "1. Project/코딩 테스트/루퍼스-스터디/5주차 - 이분탐색.md",
+    "1. Project/코딩 테스트/루퍼스-스터디/4주차 - 투포인터.md",
+    "1. Project/코딩 테스트/루퍼스-스터디/3주차 - 누적합.md",
+    "1. Project/코딩 테스트/루퍼스-스터디/2주차 - 완전 탐색.md",
+    "1. Project/코딩 테스트/루퍼스-스터디/1주차 - OT.md",
+    "1. Project/시스템 디자인/시스템 디자인 기초 테스트.md",
     "2. Area/자기개발/운영 규칙.md",
+    "README.md",
+    "2. Area/자기개발/공룡책 채팅 프롬프트.md",
+    "3. Resource/개발/OS/공룡책/Operating System Concepts 학습 가이드 (1~15장).md",
     "2. Area/자기개발/복습.md",
     "2. Area/자기개발/복습.base",
-    "2. Area/자기개발/독서.md",
     "2. Area/자기개발/독서.base",
-    "2. Area/자기개발/공룡책 채팅 프롬프트.md",
     "2. Area/자기개발",
-    "2. Area/블로그/서명은 맞는데 왜 AccessDenied였을까.md",
-    "2. Area/블로그/블로그.md",
     "2. Area/블로그/블로그.base",
-    "2. Area/블로그/로그에서 중복을 걷어낸 과정.md",
-    "2. Area/블로그/락을 걸었는데 왜 안전하지 않았을까.md",
     "2. Area/블로그",
-    "2. Area/업무/업무.md",
     "2. Area/업무/업무 학습.base",
     "2. Area/업무",
-    "홈.md",
-    "3. Resource/개발/OS/공룡책/장별 내용 요약.md",
-    "3. Resource/개발/OS/공룡책/Part.1 개관 -OS 큰 그림 잡기/장치 레지스터.md",
-    "3. Resource/개발/OS/공룡책/Part.1 개관 -OS 큰 그림 잡기/2장. 운영체제 구조 (Operating-System Structures).md",
-    "3. Resource/개발/OS/공룡책/Part.1 개관 -OS 큰 그림 잡기/1장. 서론 (Introduction).md",
-    "3. Resource/독서/전공 도서/오브젝트/요약.md",
     "3. Resource/Git/assets/SVN/SVN-2.png",
     "3. Resource/Git/assets/SVN/SVN-1.png",
     "3. Resource/Project Management/Jira/assets/About Use Jira/About Use Jira-2.png",
     "3. Resource/Project Management/Jira/assets/About Use Jira/About Use Jira-1.png",
-    "3. Resource/Project Management/Jira/About Use Jira.md",
-    "3. Resource/Project Management/Jira/Scrum의 철학.md",
-    "3. Resource/Project Management/Jira/Request to MCP Chat.md",
-    "3. Resource/Project Management/Jira/README.md",
     "무제.canvas",
-    "Daily/2026/12/12-28.md",
     "Daily/2026/12",
-    "1. Project/코드리뷰 하네스/초기 기획/06 AI 팀 역할 카드.md",
     "1. Project/흠",
     "1. Project/취업 준비/포스트매스 면접 준비/질문",
     "Repository/02 실행 계획서.png",
@@ -340,7 +339,6 @@
     "3. Resource/독서/전공 도서/객체지향의 오해와 진실/1.협력하는 객체들의 공동체.canvas",
     "3. Resource/독서/전공 도서/객체지향의 오해와 진실/4.역할,협력,책임.canvas",
     "1. Project/우아한 테크 코스/Level. 1/무제.canvas",
-    "3. Resource/독서/전공 도서/객체지향의 오해와 진실/2.이상한 나라의 객체.canvas",
-    "무제 파일 1.canvas"
+    "3. Resource/독서/전공 도서/객체지향의 오해와 진실/2.이상한 나라의 객체.canvas"
   ]
 }

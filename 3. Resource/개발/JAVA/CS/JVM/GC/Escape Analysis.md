@@ -1,3 +1,11 @@
+---
+유형: 개념
+주제: Java
+상태: 완료
+tags:
+  - JVM
+  - GC
+---
 C2 컴파일 최적화
 escape 되지 않는 변수에 대해 Heap이 아닌 레지스터에서 작업
 ## 1. Problem First

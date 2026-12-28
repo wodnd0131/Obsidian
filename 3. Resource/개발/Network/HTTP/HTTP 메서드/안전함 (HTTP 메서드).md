@@ -1,3 +1,10 @@
+---
+유형: 개념
+주제: Network
+상태: 완료
+tags:
+  - HTTP
+---
 HTTP 메서드가 서버의 상태를 바꾸지 않으면 그 메서드가 **안전**하다고 말합니다. 다른 말로 하면, 읽기 작업만 수행하는 메서드는 안전합니다. 흔히 쓰이는 HTTP 메서드 중에서는 [`GET`](https://developer.mozilla.org/ko/docs/Web/HTTP/Reference/Methods/GET), [`HEAD`](https://developer.mozilla.org/ko/docs/Web/HTTP/Reference/Methods/HEAD), [`OPTIONS`](https://developer.mozilla.org/ko/docs/Web/HTTP/Reference/Methods/OPTIONS)가 안전합니다. 모든 안전한 메서드는 [[멱등성]]또한 갖지만, 모든 멱등성을 지닌 메서드가 안전한 것은 아닙니다. 
 예컨대 [`PUT`](https://developer.mozilla.org/ko/docs/Web/HTTP/Reference/Methods/PUT)과 [`DELETE`](https://developer.mozilla.org/ko/docs/Web/HTTP/Reference/Methods/DELETE)는 둘 다 멱등성을 가졌지만 안전하지는 않은 메서드입니다.
 

@@ -1,4 +1,10 @@
-#SpringBoot/Spring 
+---
+유형: 개념
+주제: Spring
+상태: 완료
+tags:
+  - 요청처리
+---
 ## 1. Problem First
 
 ### MVC 패턴이 없던 시절 — 관심사가 뒤섞인 코드

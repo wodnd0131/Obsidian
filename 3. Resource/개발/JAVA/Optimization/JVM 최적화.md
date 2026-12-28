@@ -1,4 +1,11 @@
-#Optimization/JVM #Status/보충
+---
+유형: 개념
+주제: Java
+상태: 진행
+tags:
+  - JVM
+  - 성능튜닝
+---
 ### JIT 컴파일과 인라이닝(Inlining)
 
 [[../CS/JVM/JVM|JVM]] 은 처음엔 바이트코드를 인터프리터로 실행하다가, 자주 호출되는 코드(Hot Spot)를 감지하면 JIT(Just-In-Time) 컴파일러가 네이티브 코드로 변환한다.

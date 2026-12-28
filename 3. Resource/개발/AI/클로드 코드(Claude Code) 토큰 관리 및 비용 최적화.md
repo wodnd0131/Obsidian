@@ -1,3 +1,10 @@
+---
+유형: 개념
+주제: AI
+상태: 완료
+tags:
+  - AI에이전트
+---
 https://www.youtube.com/watch?v=afr2jTsRSMc
 
 ## 1. 서론: AI 기반 개발의 새로운 화폐, '토큰'에 대한 전략적 이해

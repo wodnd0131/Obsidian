@@ -1,4 +1,11 @@
-
+---
+유형: 개념
+주제: Spring
+상태: 완료
+tags:
+  - SpringSecurity
+  - 쿠키와세션
+---
 ### 1. Problem First
 
 설정 안 하면 어떻게 되는가.

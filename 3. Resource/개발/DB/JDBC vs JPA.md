@@ -1,4 +1,11 @@
-
+---
+유형: 개념
+주제: DB
+상태: 완료
+tags:
+  - JPA
+  - JDBC
+---
 # 한 줄 정리
 
 **JDBC** — Java에서 SQL을 직접 DB에 보내는 저수준 API 

@@ -1,3 +1,10 @@
+---
+유형: 개념
+주제: Network
+상태: 완료
+tags:
+  - 직렬화
+---
 Java에서 `@JsonProperty`는 **Jackson(잭슨) 라이브러리**가 제공하는 어노테이션으로, **자바 객체의 필드와 JSON 데이터의 키(Key)를 매핑**해주는 역할을 합니다.
 
 개발을 하다 보면 자바와 JSON의 명명 규칙(Naming Convention)이 달라서 문제가 생기곤 합니다. 자바는 보통 `camelCase`를 쓰고, JSON API들은 `snake_case`를 자주 쓰니까요.

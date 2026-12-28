@@ -1,5 +1,10 @@
-#CS/Exception/Runtime #Status/진행
-
+---
+유형: 개념
+주제: Java
+상태: 진행
+tags:
+  - 예외처리
+---
 # RunTimeException
 [공식 문서](https://docs.oracle.com/javase/8/docs/api/java/lang/RuntimeException.html)
 

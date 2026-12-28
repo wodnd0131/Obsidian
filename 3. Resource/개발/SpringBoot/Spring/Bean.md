@@ -1,4 +1,10 @@
-#SpringBoot/Spring 
+---
+유형: 개념
+주제: Spring
+상태: 완료
+tags:
+  - DI
+---
 # Spring Bean — 프레임워크가 객체를 대신 관리하는 이유
 
 ---

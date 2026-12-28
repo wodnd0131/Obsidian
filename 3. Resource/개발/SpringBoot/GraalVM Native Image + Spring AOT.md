@@ -1,4 +1,11 @@
-#SpringBoot #CS/최적화
+---
+유형: 개념
+주제: Spring
+상태: 완료
+tags:
+  - JVM
+  - SpringBoot
+---
 ## 왜 이게 나왔는가 — 시작 시간 문제
 방금 다룬 Spring Boot 초기화 순서를 보면:
 

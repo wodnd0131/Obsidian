@@ -1,3 +1,11 @@
+---
+유형: 개념
+주제: Spring
+상태: 완료
+tags:
+  - 예외처리
+  - AOP
+---
 # @ControllerAdvice의 적용 범위와 예외 처리의 경계선
 
 ## 1. Problem First — 일관된 에러 응답을 만들려는 시도가 왜 실패하는가

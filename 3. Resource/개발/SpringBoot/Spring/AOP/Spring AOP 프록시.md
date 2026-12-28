@@ -1,3 +1,10 @@
+---
+유형: 개념
+주제: Spring
+상태: 완료
+tags:
+  - AOP
+---
 ## 1. Problem First
 
 Bean을 그냥 `new`로 만들면 끼어들 수 없다.

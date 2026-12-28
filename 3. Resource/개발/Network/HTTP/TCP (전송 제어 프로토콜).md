@@ -1,4 +1,10 @@
-#Network/Protocol/HTTP
+---
+유형: 개념
+주제: Network
+상태: 완료
+tags:
+  - TCP
+---
 # TCP (Transmission Control Protocol)
 https://developer.mozilla.org/ko/docs/Glossary/TCP
 

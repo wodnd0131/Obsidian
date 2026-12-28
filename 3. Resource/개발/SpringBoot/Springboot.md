@@ -1,4 +1,10 @@
-#Springboot
+---
+유형: 개념
+주제: Spring
+상태: 완료
+tags:
+  - SpringBoot
+---
 ## 한 줄 핵심
 
 > **Spring은 프레임워크, Spring Boot는 Spring을 편하게 쓰기 위한 도구다.**

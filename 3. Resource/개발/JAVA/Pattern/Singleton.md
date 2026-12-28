@@ -1,5 +1,10 @@
-#Java/Pattern/GoF #Java/Anti-Pattern  #Status/완료 
-
+---
+유형: 개념
+주제: OOP
+상태: 완료
+tags:
+  - 디자인패턴
+---
 상태 불일치를 예방하기 위해 전역에 객체를 하나만 두자.
 
 # 1. Problem First

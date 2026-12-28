@@ -1,4 +1,10 @@
-#CS/JVM/Memory #Status/보충 
+---
+유형: 개념
+주제: Java
+상태: 진행
+tags:
+  - JVM
+---
 ## 1. Problem First
 ```
 java.lang.OutOfMemoryError: Java heap space

@@ -1,3 +1,10 @@
+---
+유형: 개념
+주제: Spring
+상태: 완료
+tags:
+  - SpringSecurity
+---
 # AuthenticationEntryPoint와 AccessDeniedHandler
 
 ## 1. Problem First — Spring Security의 기본 응답이 왜 문제가 되는가
