@@ -44,6 +44,16 @@
     "TQ_show_task_count": "checkbox",
     "TQ_show_toolbar": "checkbox",
     "TQ_show_tree": "checkbox",
-    "TQ_show_urgency": "checkbox"
+    "TQ_show_urgency": "checkbox",
+    "날짜": "date",
+    "발행일": "date",
+    "읽은쪽": "number",
+    "시작쪽": "number",
+    "끝쪽": "number",
+    "복습": "checkbox",
+    "유형": "text",
+    "주제": "text",
+    "상태": "text",
+    "책": "text"
   }
 }

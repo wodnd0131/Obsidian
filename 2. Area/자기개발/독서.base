@@ -1,0 +1,34 @@
+filters:
+  and:
+    - '!file.inFolder("Templates")'
+views:
+  - type: table
+    name: 최근 기록
+    filters:
+      and:
+        - note["유형"] == "데일리"
+    order:
+      - file.name
+      - note.날짜
+      - note.읽은쪽
+      - note.복습
+    sort:
+      - property: note.날짜
+        direction: DESC
+    limit: 7
+    summaries:
+      note.읽은쪽: Sum
+  - type: table
+    name: 독서 노트
+    filters:
+      and:
+        - note["유형"] == "독서"
+    order:
+      - file.name
+      - note.책
+      - note.시작쪽
+      - note.끝쪽
+      - note.상태
+    sort:
+      - property: note.시작쪽
+        direction: DESC

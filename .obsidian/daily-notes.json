@@ -1,3 +1,5 @@
 {
-  "folder": "Calender"
+  "folder": "Daily",
+  "format": "YYYY/MM/MM-DD",
+  "template": "Templates/DATE_TAMPLATE"
 }

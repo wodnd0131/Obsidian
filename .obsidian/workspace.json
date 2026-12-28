@@ -4,20 +4,45 @@
     "type": "split",
     "children": [
       {
-        "id": "f626630c034394bf",
+        "id": "70742ec859831eea",
         "type": "tabs",
         "children": [
           {
-            "id": "b8db86f18e03518f",
+            "id": "98dd0490af648e10",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "3. Resource/개발/OS/공룡책/Operating System Concepts 학습 가이드 (1~15장).md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "새 탭"
+              "title": "Operating System Concepts 학습 가이드 (1~15장)"
+            }
+          },
+          {
+            "id": "887b3ed7d7d3b078",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "홈.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "홈"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -37,7 +62,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "파일 탐색기"
@@ -60,7 +87,7 @@
               "type": "recent-files",
               "state": {},
               "icon": "clock",
-              "title": "Recent Files"
+              "title": "Recent files"
             }
           },
           {
@@ -124,9 +151,66 @@
               "icon": "spreadsheet",
               "title": "Advanced Tables"
             }
+          },
+          {
+            "id": "7b37874469088020",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "홈.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "백링크"
+            }
+          },
+          {
+            "id": "75828f4b8acdae9c",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "홈.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "나가는 링크"
+            }
+          },
+          {
+            "id": "e75e3c76247910aa",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "모든 속성"
+            }
+          },
+          {
+            "id": "f7bc82a1c676951e",
+            "type": "leaf",
+            "state": {
+              "type": "review-queue-list-view",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "review-queue-list-view"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 6
       },
       {
         "id": "d3528216916afc7f",
@@ -185,68 +269,71 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "templates:템플릿 삽입": false,
+      "homepage:Open homepage": false,
+      "obsidian-spaced-repetition:플래시카드 리뷰": false,
       "graph:그래프 뷰 열기": false,
-      "markdown-importer:마크다운 형식 불러오기 열기": true,
       "zk-prefixer:새 고유 노트 생성": false,
       "canvas:새 캔버스 만들기": false,
       "command-palette:명령어 팔레트 열기": true,
       "obsidian-git:Open Git source control": false,
       "obsidian-kanban:새 보드 만들기": false,
       "table-editor-obsidian:Advanced Tables Toolbar": true,
-      "obsidian-custom-frames:Open Todo.List": true,
       "bases:새 베이스 생성하기": false,
       "daily-notes:오늘의 일일 노트 열기": true,
       "periodic-notes:Open today": false
     }
   },
-  "active": "2bc5d761b7ec59ec",
+  "active": "f7bc82a1c676951e",
   "lastOpenFiles": [
+    "3. Resource/개발/OS/공룡책/Operating System Concepts 학습 가이드 (1~15장).md",
+    "2. Area/자기개발/지도.canvas",
+    "Templates/개념 정리.md",
+    "Templates/블로그.md",
+    "Templates/업무 학습.md",
+    "Templates/독서.md",
+    "2. Area/자기개발/운영 규칙.md",
+    "2. Area/자기개발/복습.md",
+    "2. Area/자기개발/복습.base",
+    "2. Area/자기개발/독서.md",
+    "2. Area/자기개발/독서.base",
+    "2. Area/자기개발/공룡책 채팅 프롬프트.md",
+    "2. Area/자기개발",
+    "2. Area/블로그/서명은 맞는데 왜 AccessDenied였을까.md",
+    "2. Area/블로그/블로그.md",
+    "2. Area/블로그/블로그.base",
+    "2. Area/블로그/로그에서 중복을 걷어낸 과정.md",
+    "2. Area/블로그/락을 걸었는데 왜 안전하지 않았을까.md",
+    "2. Area/블로그",
+    "2. Area/업무/업무.md",
+    "2. Area/업무/업무 학습.base",
+    "2. Area/업무",
+    "홈.md",
+    "3. Resource/개발/OS/공룡책/장별 내용 요약.md",
+    "3. Resource/개발/OS/공룡책/Part.1 개관 -OS 큰 그림 잡기/장치 레지스터.md",
+    "3. Resource/개발/OS/공룡책/Part.1 개관 -OS 큰 그림 잡기/2장. 운영체제 구조 (Operating-System Structures).md",
+    "3. Resource/개발/OS/공룡책/Part.1 개관 -OS 큰 그림 잡기/1장. 서론 (Introduction).md",
+    "3. Resource/독서/전공 도서/오브젝트/요약.md",
+    "3. Resource/Git/assets/SVN/SVN-2.png",
+    "3. Resource/Git/assets/SVN/SVN-1.png",
+    "3. Resource/Project Management/Jira/assets/About Use Jira/About Use Jira-2.png",
+    "3. Resource/Project Management/Jira/assets/About Use Jira/About Use Jira-1.png",
+    "3. Resource/Project Management/Jira/About Use Jira.md",
+    "3. Resource/Project Management/Jira/Scrum의 철학.md",
+    "3. Resource/Project Management/Jira/Request to MCP Chat.md",
+    "3. Resource/Project Management/Jira/README.md",
+    "무제.canvas",
+    "Daily/2026/12/12-28.md",
+    "Daily/2026/12",
     "1. Project/코드리뷰 하네스/초기 기획/06 AI 팀 역할 카드.md",
-    "1. Project/코드리뷰 하네스/초기 기획/05 AI 팀 온보딩 (CLAUDE.md).md",
-    "1. Project/코드리뷰 하네스/초기 기획/04 평가 계획서.md",
-    "1. Project/코드리뷰 하네스/초기 기획/03 기술 설계서.md",
-    "1. Project/코드리뷰 하네스/초기 기획/02 실행 계획서.md",
-    "1. Project/코드리뷰 하네스/초기 기획/01 기획서 (PRD).md",
-    "Daily/2026/09/09-21.md",
-    "1. Project/취업 준비/포스트매스 면접 준비/자기소개.md",
-    "해야하는 일.md",
-    "1. Project/흠/무제.md",
-    "1. Project/취업 준비/포스트매스 면접 준비/질문/B1~B8 관측·인프라 모의 답변.md",
-    "1. Project/취업 준비/포스트매스 면접 준비/질문/포폴 기반 문제 정리.md",
     "1. Project/흠",
-    "1. Project/취업 준비/포스트매스 면접 준비/질문/A1. Pickeat 결과 생성 동시성.md",
-    "1. Project/취업 준비/포스트매스 면접 준비/질문/A2. Lost Update.md",
-    "1. Project/취업 준비/포스트매스 면접 준비/질문/A3. 격리 수준.md",
-    "1. Project/취업 준비/포스트매스 면접 준비/질문/S3 이미지 업로드 파이프라인.md",
-    "1. Project/취업 준비/포스트매스 면접 준비/락을 걸었는데 왜 안전하지 않았을까 — Pickeat 동시 결과 요청 트러블슈팅.md",
-    "1. Project/취업 준비/이력서/이력서 v4 기반 면접 질문 리스트.md",
-    "1. Project/취업 준비/소스들/더 나은 이상 탐지를 위한 여정- 서버부터 서비스 그리고 문화까지.md",
-    "1. Project/취업 준비/소스들/버저닝 인터셉터.md",
-    "1. Project/취업 준비/소스들/소프트 딜리트 패턴.md",
-    "1. Project/취업 준비/소스들/User-Agent를 통한 미리보기 문제 해결.md",
-    "1. Project/취업 준비/소스들/글로벌 타깃팅 서비스, 수억 명의 고객을 향한 도전.md",
-    "1. Project/취업 준비/이력서/백엔드 포트폴리오 제작 프레임워크.md",
-    "1. Project/취업 준비/소스들/CICD 리태깅 복구.md",
-    "1. Project/취업 준비/커멘트/인적성/개발자로서 강점,단점.md",
     "1. Project/취업 준비/포스트매스 면접 준비/질문",
-    "1. Project/취업 준비/포스트매스 면접 준비",
-    "1. Project/운영체제",
-    "1. Project/시스템 디자인",
-    "Daily/2026/11",
-    "1. Project/코드리뷰 하네스/초기 기획",
     "Repository/02 실행 계획서.png",
     "Repository/03 기술 설계서.png",
-    "1. Project/코드리뷰 하네스",
     "Repository/9주차 - Tree-19.png",
     "Repository/9주차 - Tree-20.png",
     "Repository/9주차 - Tree-20.png",
     "Repository/9주차 - Tree-18.png",
-    "Repository/9주차 - Tree-17.png",
-    "Repository/9주차 - Tree-16.png",
-    "Repository/9주차 - Tree-15.png",
-    "Repository/9주차 - Tree-15.png",
-    "Daily/2026/10",
-    "Daily/2026/09",
     "3. Resource/독서/전공 도서/객체지향의 오해와 진실/3.타입과 추상화.canvas",
     "3. Resource/우아한 테크 코스/Level. 1/장기 - 메세징.canvas",
     "Todo/Canvas.todo.canvas",
@@ -254,8 +341,6 @@
     "3. Resource/독서/전공 도서/객체지향의 오해와 진실/4.역할,협력,책임.canvas",
     "1. Project/우아한 테크 코스/Level. 1/무제.canvas",
     "3. Resource/독서/전공 도서/객체지향의 오해와 진실/2.이상한 나라의 객체.canvas",
-    "무제 파일 1.canvas",
-    "무제 파일 3.canvas",
-    "무제 파일 2.canvas"
+    "무제 파일 1.canvas"
   ]
 }

@@ -1,6 +1,62 @@
 {
   "recentFiles": [
     {
+      "basename": "홈",
+      "path": "홈.md"
+    },
+    {
+      "basename": "Operating System Concepts 학습 가이드 (1~15장)",
+      "path": "3. Resource/개발/OS/공룡책/Operating System Concepts 학습 가이드 (1~15장).md"
+    },
+    {
+      "basename": "장별 내용 요약",
+      "path": "3. Resource/개발/OS/공룡책/장별 내용 요약.md"
+    },
+    {
+      "basename": "장치 레지스터",
+      "path": "3. Resource/개발/OS/공룡책/Part.1 개관 -OS 큰 그림 잡기/장치 레지스터.md"
+    },
+    {
+      "basename": "2장. 운영체제 구조 (Operating-System Structures)",
+      "path": "3. Resource/개발/OS/공룡책/Part.1 개관 -OS 큰 그림 잡기/2장. 운영체제 구조 (Operating-System Structures).md"
+    },
+    {
+      "basename": "1장. 서론 (Introduction)",
+      "path": "3. Resource/개발/OS/공룡책/Part.1 개관 -OS 큰 그림 잡기/1장. 서론 (Introduction).md"
+    },
+    {
+      "basename": "요약",
+      "path": "3. Resource/독서/전공 도서/오브젝트/요약.md"
+    },
+    {
+      "basename": "SVN-2",
+      "path": "3. Resource/Git/assets/SVN/SVN-2.png"
+    },
+    {
+      "basename": "SVN-1",
+      "path": "3. Resource/Git/assets/SVN/SVN-1.png"
+    },
+    {
+      "basename": "About Use Jira-2",
+      "path": "3. Resource/Project Management/Jira/assets/About Use Jira/About Use Jira-2.png"
+    },
+    {
+      "basename": "About Use Jira-1",
+      "path": "3. Resource/Project Management/Jira/assets/About Use Jira/About Use Jira-1.png"
+    },
+    {
+      "basename": "About Use Jira",
+      "path": "3. Resource/Project Management/Jira/About Use Jira.md"
+    },
+    {
+      "basename": "Scrum의 철학",
+      "path": "3. Resource/Project Management/Jira/Scrum의 철학.md"
+    },
+    {
+      "basename": "12-28",
+      "path": "Daily/2026/12/12-28.md"
+    },
+    {
       "basename": "07 작업·의사결정 로그",
       "path": "1. Project/코드리뷰 하네스/초기 기획/07 작업·의사결정 로그.md"
     },
@@ -143,62 +199,6 @@
     {
       "basename": "9주차 - Tree-19",
       "path": "Repository/9주차 - Tree-19.png"
-    },
-    {
-      "basename": "7주차 - DP",
-      "path": "1. Project/코딩 테스트/루퍼스-스터디/7주차 - DP.md"
-    },
-    {
-      "basename": "Claude All in one",
-      "path": "1. Project/취업 준비/커멘트/Claude All in one.md"
-    },
-    {
-      "basename": "AI는 어떻게 생각하시나요",
-      "path": "1. Project/취업 준비/커멘트/AI는 어떻게 생각하시나요.md"
-    },
-    {
-      "basename": "면접 기본 질문 모음",
-      "path": "1. Project/취업 준비/커멘트/면접 기본 질문 모음.md"
-    },
-    {
-      "basename": "8주차 - DFS,BFS,다익스트라",
-      "path": "1. Project/코딩 테스트/루퍼스-스터디/8주차 - DFS,BFS,다익스트라.md"
-    },
-    {
-      "basename": "코딩테스트 Java 문법 치트시트",
-      "path": "1. Project/코딩 테스트/코딩테스트 Java 문법 치트시트.md"
-    },
-    {
-      "basename": "코테용 문법",
-      "path": "1. Project/코딩 테스트/코테용 문법.md"
-    },
-    {
-      "basename": "10-13",
-      "path": "Daily/2026/10/10-13.md"
-    },
-    {
-      "basename": "DATE_TAMPLATE",
-      "path": "Templates/DATE_TAMPLATE.md"
-    },
-    {
-      "basename": "10-08",
-      "path": "Daily/2026/10/10-08.md"
-    },
-    {
-      "basename": "10-07",
-      "path": "Daily/2026/10/10-07.md"
-    },
-    {
-      "basename": "4주차 - 투포인터",
-      "path": "1. Project/코딩 테스트/루퍼스-스터디/4주차 - 투포인터.md"
-    },
-    {
-      "basename": "3주차 - 누적합",
-      "path": "1. Project/코딩 테스트/루퍼스-스터디/3주차 - 누적합.md"
-    },
-    {
-      "basename": "6주차 - 백트래킹",
-      "path": "1. Project/코딩 테스트/루퍼스-스터디/6주차 - 백트래킹.md"
     }
   ],
   "omittedPaths": [],
