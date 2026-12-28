@@ -4,6 +4,7 @@
 상태: 완료
 tags:
   - SQL
+  - MySQL
 ---
 # SQL 기본 문법 — MySQL 기준
 

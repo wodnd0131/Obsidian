@@ -5,6 +5,7 @@
 tags:
   - 쿼리최적화
   - MySQL
+  - 인덱스
 ---
 ## 1. Problem First — 옵티마이저가 없었다면
 

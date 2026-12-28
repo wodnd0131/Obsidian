@@ -1,0 +1,61 @@
+{
+  "rules": [
+    {
+      "match": {
+        "유형": "업무"
+      },
+      "folder": "2. Area/개발/업무",
+      "template": "Templates/업무 학습.md"
+    },
+    {
+      "match": {
+        "유형": "블로그"
+      },
+      "folder": "2. Area/개발/블로그",
+      "template": "Templates/블로그.md"
+    },
+    {
+      "match": {
+        "유형": "책"
+      },
+      "template": "Templates/전공 도서.md"
+    },
+    {
+      "match": {
+        "유형": "독서"
+      },
+      "template": "Templates/독서.md"
+    },
+    {
+      "match": {
+        "유형": "시험",
+        "분야": "언어"
+      },
+      "template": "Templates/시험 목표.md",
+      "set": {
+        "주제": null,
+        "분야": "언어"
+      }
+    },
+    {
+      "match": {
+        "유형": "시험"
+      },
+      "template": "Templates/시험 목표.md"
+    },
+    {
+      "match": {
+        "유형": "학습"
+      },
+      "folder": "2. Area/자기개발",
+      "template": "Templates/시험 학습.md"
+    },
+    {
+      "match": {
+        "유형": "개념"
+      },
+      "folder": "3. Resource/개발",
+      "template": "Templates/개념 정리.md"
+    }
+  ]
+}

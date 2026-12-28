@@ -5,6 +5,7 @@
 tags:
   - HTTP
   - 캐시
+  - 프록시와CDN
 ---
 ## 1. Problem First — 캐시가 없을 때 어떤 일이 생기나
 

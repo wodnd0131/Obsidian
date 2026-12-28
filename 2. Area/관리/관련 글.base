@@ -1,0 +1,12 @@
+filters:
+  and:
+    - '!note["주제"].isEmpty()'
+    - '!file.inFolder("Templates")'
+    - file.path != this.file.path
+    - file.tags.filter(this.file.tags.contains(value)).length > 0
+views:
+  - type: table
+    name: 관련 글
+    order:
+      - file.name
+      - file.tags

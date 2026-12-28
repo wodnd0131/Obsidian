@@ -1,0 +1,95 @@
+filters:
+  and:
+    - note["유형"] == "개념"
+    - '!file.inFolder("Templates")'
+views:
+  - type: table
+    name: 전체
+    groupBy:
+      property: note.주제
+      direction: ASC
+    order:
+      - file.name
+      - file.tags
+      - note.상태
+  - type: table
+    name: DB
+    filters:
+      and:
+        - note["주제"] == "DB"
+    order:
+      - file.name
+      - file.tags
+      - note.상태
+  - type: table
+    name: Java
+    filters:
+      and:
+        - note["주제"] == "Java"
+    order:
+      - file.name
+      - file.tags
+      - note.상태
+  - type: table
+    name: OOP
+    filters:
+      and:
+        - note["주제"] == "OOP"
+    order:
+      - file.name
+      - file.tags
+      - note.상태
+  - type: table
+    name: Spring
+    filters:
+      and:
+        - note["주제"] == "Spring"
+    order:
+      - file.name
+      - file.tags
+      - note.상태
+  - type: table
+    name: Network
+    filters:
+      and:
+        - note["주제"] == "Network"
+    order:
+      - file.name
+      - file.tags
+      - note.상태
+  - type: table
+    name: Infra
+    filters:
+      and:
+        - note["주제"] == "Infra"
+    order:
+      - file.name
+      - file.tags
+      - note.상태
+  - type: table
+    name: OS
+    filters:
+      and:
+        - note["주제"] == "OS"
+    order:
+      - file.name
+      - file.tags
+      - note.상태
+  - type: table
+    name: AI
+    filters:
+      and:
+        - note["주제"] == "AI"
+    order:
+      - file.name
+      - file.tags
+      - note.상태
+  - type: table
+    name: 테스트
+    filters:
+      and:
+        - note["주제"] == "테스트"
+    order:
+      - file.name
+      - file.tags
+      - note.상태

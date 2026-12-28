@@ -4,6 +4,7 @@
 상태: 완료
 tags:
   - SpringSecurity
+  - JWT
   - 쿠키와세션
 ---
 ### 1. Problem First

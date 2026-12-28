@@ -5,24 +5,104 @@
       "path": "홈.md"
     },
     {
+      "basename": "README",
+      "path": "README.md"
+    },
+    {
+      "basename": "S3 이미지 업로드 파이프라인",
+      "path": "4. Archive/프로젝트/스위프(Orbits)/이미지 업로드/S3 이미지 업로드 파이프라인.md"
+    },
+    {
+      "basename": "CloudFront 도입 검토 - Troubleshooting 정리",
+      "path": "4. Archive/프로젝트/스위프(Orbits)/이미지 업로드/CloudFront 도입 검토 - Troubleshooting 정리.md"
+    },
+    {
+      "basename": "CDN 접근 문제",
+      "path": "4. Archive/프로젝트/스위프(Orbits)/이미지 업로드/CDN 접근 문제.md"
+    },
+    {
+      "basename": "이미지 람다 통계",
+      "path": "4. Archive/프로젝트/스위프(Orbits)/이미지 업로드/이미지 람다 통계.md"
+    },
+    {
+      "basename": "Apple 회원탈퇴 시 revoke API 연동",
+      "path": "4. Archive/프로젝트/스위프(Orbits)/시큐리티/Apple 회원탈퇴 시 revoke API 연동.md"
+    },
+    {
+      "basename": "스프링 시큐리티 도입 리뷰",
+      "path": "4. Archive/프로젝트/스위프(Orbits)/시큐리티/스프링 시큐리티 도입 리뷰.md"
+    },
+    {
+      "basename": "로깅 시스템 구축",
+      "path": "4. Archive/프로젝트/스위프(Orbits)/로깅/로깅 시스템 구축.md"
+    },
+    {
+      "basename": "Index",
+      "path": "4. Archive/Index.md"
+    },
+    {
+      "basename": "태그 정리",
+      "path": "2. Area/관리/태그 정리.md"
+    },
+    {
+      "basename": "Clean Code",
+      "path": "3. Resource/개발/JAVA/Clean-code/Clean Code.md"
+    },
+    {
+      "basename": "좋은 메서드 명칭 작성법",
+      "path": "3. Resource/개발/JAVA/Clean-code/좋은 메서드 명칭 작성법.md"
+    },
+    {
+      "basename": "학습 흐름",
+      "path": "2. Area/관리/학습 흐름.canvas"
+    },
+    {
       "basename": "복습",
-      "path": "2. Area/자기개발/복습.md"
+      "path": "2. Area/개발/복습/복습.base"
+    },
+    {
+      "basename": "독서",
+      "path": "2. Area/개발/전공 도서/독서.md"
+    },
+    {
+      "basename": "공룡책 채팅 프롬프트",
+      "path": "2. Area/개발/전공 도서/공룡책 채팅 프롬프트.md"
+    },
+    {
+      "basename": "업무 학습",
+      "path": "2. Area/개발/업무/업무 학습.base"
     },
     {
       "basename": "블로그",
-      "path": "2. Area/블로그/블로그.md"
+      "path": "2. Area/개발/블로그/블로그.md"
+    },
+    {
+      "basename": "블로그",
+      "path": "2. Area/개발/블로그/블로그.base"
+    },
+    {
+      "basename": "운영 규칙",
+      "path": "2. Area/관리/운영 규칙.md"
+    },
+    {
+      "basename": "시스템 디자인 기초 테스트",
+      "path": "1. Project/시스템 디자인/시스템 디자인 기초 테스트.md"
+    },
+    {
+      "basename": "1주차 - OT",
+      "path": "1. Project/코딩 테스트/루퍼스-스터디/1주차 - OT.md"
+    },
+    {
+      "basename": "복습",
+      "path": "2. Area/개발/복습/복습.md"
     },
     {
       "basename": "업무",
-      "path": "2. Area/업무/업무.md"
+      "path": "2. Area/개발/업무/업무.md"
     },
     {
       "basename": "DATE_TAMPLATE",
       "path": "Templates/DATE_TAMPLATE.md"
-    },
-    {
-      "basename": "12-28",
-      "path": "Daily/2026/12/12-28.md"
     },
     {
       "basename": "독서",
@@ -73,50 +153,6 @@
       "path": "1. Project/코딩 테스트/루퍼스-스터디/2주차 - 완전 탐색.md"
     },
     {
-      "basename": "1주차 - OT",
-      "path": "1. Project/코딩 테스트/루퍼스-스터디/1주차 - OT.md"
-    },
-    {
-      "basename": "시스템 디자인 기초 테스트",
-      "path": "1. Project/시스템 디자인/시스템 디자인 기초 테스트.md"
-    },
-    {
-      "basename": "운영 규칙",
-      "path": "2. Area/자기개발/운영 규칙.md"
-    },
-    {
-      "basename": "README",
-      "path": "README.md"
-    },
-    {
-      "basename": "Operating System Concepts 학습 가이드 (1~15장)",
-      "path": "3. Resource/개발/OS/공룡책/Operating System Concepts 학습 가이드 (1~15장).md"
-    },
-    {
-      "basename": "독서",
-      "path": "2. Area/자기개발/독서.md"
-    },
-    {
-      "basename": "공룡책 채팅 프롬프트",
-      "path": "2. Area/자기개발/공룡책 채팅 프롬프트.md"
-    },
-    {
-      "basename": "장별 내용 요약",
-      "path": "3. Resource/개발/OS/공룡책/장별 내용 요약.md"
-    },
-    {
-      "basename": "장치 레지스터",
-      "path": "3. Resource/개발/OS/공룡책/Part.1 개관 -OS 큰 그림 잡기/장치 레지스터.md"
-    },
-    {
-      "basename": "2장. 운영체제 구조 (Operating-System Structures)",
-      "path": "3. Resource/개발/OS/공룡책/Part.1 개관 -OS 큰 그림 잡기/2장. 운영체제 구조 (Operating-System Structures).md"
-    },
-    {
-      "basename": "1장. 서론 (Introduction)",
-      "path": "3. Resource/개발/OS/공룡책/Part.1 개관 -OS 큰 그림 잡기/1장. 서론 (Introduction).md"
-    },
-    {
       "basename": "요약",
       "path": "3. Resource/독서/전공 도서/오브젝트/요약.md"
     },
@@ -147,46 +183,6 @@
     {
       "basename": "07 작업·의사결정 로그",
       "path": "1. Project/코드리뷰 하네스/초기 기획/07 작업·의사결정 로그.md"
-    },
-    {
-      "basename": "06 AI 팀 역할 카드",
-      "path": "1. Project/코드리뷰 하네스/초기 기획/06 AI 팀 역할 카드.md"
-    },
-    {
-      "basename": "05 AI 팀 온보딩 (CLAUDE.md)",
-      "path": "1. Project/코드리뷰 하네스/초기 기획/05 AI 팀 온보딩 (CLAUDE.md).md"
-    },
-    {
-      "basename": "04 평가 계획서",
-      "path": "1. Project/코드리뷰 하네스/초기 기획/04 평가 계획서.md"
-    },
-    {
-      "basename": "03 기술 설계서",
-      "path": "1. Project/코드리뷰 하네스/초기 기획/03 기술 설계서.md"
-    },
-    {
-      "basename": "02 실행 계획서",
-      "path": "1. Project/코드리뷰 하네스/초기 기획/02 실행 계획서.md"
-    },
-    {
-      "basename": "01 기획서 (PRD)",
-      "path": "1. Project/코드리뷰 하네스/초기 기획/01 기획서 (PRD).md"
-    },
-    {
-      "basename": "09-21",
-      "path": "Daily/2026/09/09-21.md"
-    },
-    {
-      "basename": "자기소개",
-      "path": "1. Project/취업 준비/포스트매스 면접 준비/자기소개.md"
-    },
-    {
-      "basename": "무제",
-      "path": "1. Project/흠/무제.md"
-    },
-    {
-      "basename": "B1~B8 관측·인프라 모의 답변",
-      "path": "1. Project/취업 준비/포스트매스 면접 준비/질문/B1~B8 관측·인프라 모의 답변.md"
     }
   ],
   "omittedPaths": [],

@@ -1,0 +1,9 @@
+{
+  "id": "vault-auto-template",
+  "name": "자동 템플릿",
+  "version": "1.0.0",
+  "minAppVersion": "1.10.0",
+  "description": "본문이 빈 새 노트가 생기면 유형이나 폴더에 맞는 템플릿을 넣습니다. 규칙은 data.json에 있습니다.",
+  "author": "Wddy",
+  "isDesktopOnly": false
+}

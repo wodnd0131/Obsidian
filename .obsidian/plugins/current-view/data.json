@@ -2,22 +2,30 @@
   "debounceTimeout": 300,
   "customFrontmatterKey": "보기",
   "ignoreAlreadyOpen": false,
-  "ignoreForceViewAll": false,
+  "ignoreForceViewAll": true,
   "folderRules": [
     {
       "path": "Daily",
       "mode": "보기: live"
     },
     {
-      "path": "2. Area/업무",
+      "path": "2. Area/개발/업무",
       "mode": "보기: live"
     },
     {
-      "path": "2. Area/블로그",
+      "path": "2. Area/개발/블로그",
       "mode": "보기: live"
     },
     {
       "path": "Templates",
+      "mode": "보기: live"
+    },
+    {
+      "path": "2. Area/자기개발/언어",
+      "mode": "보기: live"
+    },
+    {
+      "path": "2. Area/자기개발/자격증",
       "mode": "보기: live"
     }
   ],

@@ -3,8 +3,9 @@
 주제: Spring
 상태: 완료
 tags:
-  - Tomcat
   - 요청처리
+  - Tomcat
+  - 예외처리
 ---
 ## 1. Problem First
 

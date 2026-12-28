@@ -1,0 +1,15 @@
+filters:
+  and:
+    - note["유형"] == "업무"
+    - '!file.inFolder("Templates")'
+views:
+  - type: table
+    name: 전체
+    order:
+      - file.name
+      - 주제
+      - 상태
+      - 날짜
+    sort:
+      - property: 날짜
+        direction: DESC

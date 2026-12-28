@@ -4,6 +4,8 @@
 상태: 완료
 tags:
   - Tomcat
+  - 스레드
+  - HTTP
 ---
 # Coyote — Tomcat의 커넥터 모듈
 

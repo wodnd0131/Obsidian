@@ -4,6 +4,7 @@
 상태: 완료
 tags:
   - SpringSecurity
+  - 예외처리
 ---
 # AuthenticationEntryPoint와 AccessDeniedHandler
 

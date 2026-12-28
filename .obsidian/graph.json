@@ -1,6 +1,6 @@
 {
   "collapse-filter": false,
-  "search": "-path:Daily -path:Templates -path:\"2. Area\" -file:README -file:홈 -file:Index",
+  "search": "-path:Daily -path:Templates -path:\"2. Area/관리\" -file:README -file:홈 -file:Index -[\"유형\":허브]",
   "showTags": true,
   "showAttachments": false,
   "hideUnresolved": true,
@@ -104,6 +104,27 @@
         "a": 1,
         "rgb": 9133302
       }
+    },
+    {
+      "query": "[\"주제\":영어]",
+      "color": {
+        "a": 1,
+        "rgb": 959977
+      }
+    },
+    {
+      "query": "[\"주제\":일본어]",
+      "color": {
+        "a": 1,
+        "rgb": 16007006
+      }
+    },
+    {
+      "query": "[\"주제\":자격증]",
+      "color": {
+        "a": 1,
+        "rgb": 14251782
+      }
     }
   ],
   "collapse-display": true,
@@ -116,6 +137,6 @@
   "repelStrength": 10,
   "linkStrength": 1,
   "linkDistance": 120,
-  "scale": 0.0939292790284697,
+  "scale": 0.3628873693012113,
   "close": true
 }

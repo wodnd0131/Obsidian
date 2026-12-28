@@ -1,0 +1,39 @@
+filters:
+  and:
+    - '!file.inFolder("Templates")'
+views:
+  - type: table
+    name: 언어
+    filters:
+      and:
+        - note["유형"] == "시험"
+        - note["분야"] == "언어"
+    order:
+      - file.name
+      - note.목표
+      - note.시험일
+      - note.상태
+  - type: table
+    name: 자격증
+    filters:
+      and:
+        - note["유형"] == "시험"
+        - note["분야"] == "자격증"
+    order:
+      - file.name
+      - note.목표
+      - note.시험일
+      - note.상태
+  - type: table
+    name: 이 시험의 기록
+    filters:
+      and:
+        - note["유형"] == "학습"
+        - note["시험"] == this.note["시험"]
+    order:
+      - file.name
+      - note.날짜
+      - note.상태
+    sort:
+      - property: note.날짜
+        direction: DESC

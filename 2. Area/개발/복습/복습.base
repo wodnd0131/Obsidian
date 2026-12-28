@@ -1,0 +1,16 @@
+filters:
+  and:
+    - '!file.inFolder("Templates")'
+    - or:
+        - file.hasTag("review")
+        - file.hasTag("flashcards")
+views:
+  - type: table
+    name: 복습 대상
+    order:
+      - file.name
+      - 주제
+      - sr-due
+    sort:
+      - property: sr-due
+        direction: ASC

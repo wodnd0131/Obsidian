@@ -4,6 +4,7 @@
 상태: 진행
 tags:
   - JVM
+  - GC
 ---
 ## 1. Problem First
 ```

@@ -4,6 +4,7 @@
 상태: 완료
 tags:
   - TCP
+  - 암호화
 ---
 # TCP (Transmission Control Protocol)
 https://developer.mozilla.org/ko/docs/Glossary/TCP

@@ -4,6 +4,8 @@
 상태: 완료
 tags:
   - 트랜잭션
+  - AOP
+  - 예외처리
 ---
 # Spring `@Transactional` 내부 동작 — AOP 프록시
 

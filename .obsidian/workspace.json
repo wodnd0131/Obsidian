@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "70742ec859831eea",
+        "id": "5849e623739115d4",
         "type": "tabs",
         "children": [
           {
-            "id": "887b3ed7d7d3b078",
+            "id": "7667362d6c55620a",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -25,20 +25,30 @@
             }
           },
           {
-            "id": "37c10e79e4ccfe40",
+            "id": "bc5cc83fd883e515",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "홈.md",
-                "mode": "source",
+                "file": "README.md",
+                "mode": "preview",
                 "source": false,
                 "backlinks": null,
                 "propertiesDisplay": null,
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "홈"
+              "title": "README"
+            }
+          },
+          {
+            "id": "54021f89001165e8",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "그래프 뷰"
             }
           }
         ]
@@ -74,7 +84,10 @@
             "type": "leaf",
             "state": {
               "type": "bookmarks",
-              "state": {},
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
               "icon": "lucide-bookmark",
               "title": "북마크"
             }
@@ -95,7 +108,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "락",
+                "query": "tag:#요청처리",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -285,48 +298,49 @@
   },
   "active": "f7bc82a1c676951e",
   "lastOpenFiles": [
-    "2. Area/자기개발/지도.canvas",
-    "2. Area/자기개발/태그 정리.md",
-    "2. Area/자기개발/학습 흐름.canvas",
     "홈.md",
-    "Templates/DATE_TAMPLATE.md",
-    "Daily/2026/12/12-28.md",
-    "Templates/독서.md",
-    "Templates/개념 정리.md",
-    "Templates/업무 학습.md",
-    "Templates/블로그.md",
-    "2. Area/블로그/락을 걸었는데 왜 안전하지 않았을까.md",
-    "2. Area/블로그/로그에서 중복을 걷어낸 과정.md",
-    "1. Project/코딩 테스트/알고리즘/수학적 지식.md",
-    "1. Project/코딩 테스트/루퍼스-스터디/9주차 - Tree.md",
-    "1. Project/코딩 테스트/루퍼스-스터디/8주차 - DFS,BFS,다익스트라.md",
-    "1. Project/코딩 테스트/루퍼스-스터디/7주차 - DP.md",
-    "1. Project/코딩 테스트/루퍼스-스터디/5주차 - 이분탐색.md",
-    "1. Project/코딩 테스트/루퍼스-스터디/4주차 - 투포인터.md",
-    "1. Project/코딩 테스트/루퍼스-스터디/3주차 - 누적합.md",
-    "1. Project/코딩 테스트/루퍼스-스터디/2주차 - 완전 탐색.md",
-    "1. Project/코딩 테스트/루퍼스-스터디/1주차 - OT.md",
-    "1. Project/시스템 디자인/시스템 디자인 기초 테스트.md",
-    "2. Area/자기개발/운영 규칙.md",
     "README.md",
-    "2. Area/자기개발/공룡책 채팅 프롬프트.md",
-    "3. Resource/개발/OS/공룡책/Operating System Concepts 학습 가이드 (1~15장).md",
-    "2. Area/자기개발/복습.md",
-    "2. Area/자기개발/복습.base",
-    "2. Area/자기개발/독서.base",
-    "2. Area/자기개발",
-    "2. Area/블로그/블로그.base",
-    "2. Area/블로그",
-    "2. Area/업무/업무 학습.base",
-    "2. Area/업무",
+    "3. Resource/개발/OS/공룡책/영상 정리/1차시 프로세스와 스레드.md",
+    "3. Resource/개발/OS/공룡책/공룡책 영상 순서 독서 계획.md",
+    "3. Resource/개발/OS/공룡책/독서 기록",
+    "3. Resource/개발/OS/공룡책/영상 정리",
+    "3. Resource/개발/OS/공룡책",
+    "3. Resource/개발/OS",
+    "2. Area/관리/관련 글.base",
+    "2. Area/관리/자료 찾기.base",
+    "4. Archive/프로젝트/스위프(Orbits)/이미지 업로드/S3 이미지 업로드 파이프라인.md",
+    "4. Archive/프로젝트/스위프(Orbits)/이미지 업로드/CloudFront 도입 검토 - Troubleshooting 정리.md",
+    "4. Archive/프로젝트/스위프(Orbits)/이미지 업로드/CDN 접근 문제.md",
+    "4. Archive/프로젝트/스위프(Orbits)/이미지 업로드/이미지 람다 통계.md",
+    "4. Archive/프로젝트/스위프(Orbits)/시큐리티/Apple 회원탈퇴 시 revoke API 연동.md",
+    "4. Archive/프로젝트/스위프(Orbits)/시큐리티/스프링 시큐리티 도입 리뷰.md",
+    "4. Archive/프로젝트/스위프(Orbits)/로깅/로깅 시스템 구축.md",
+    "4. Archive/Index.md",
+    "2. Area/관리/태그 정리.md",
+    "3. Resource/개발/JAVA/Clean-code/Clean Code.md",
+    "3. Resource/개발/JAVA/Clean-code/좋은 메서드 명칭 작성법.md",
+    "3. Resource/개발/AI/하네스/skilll & hook.md",
+    "3. Resource/개발/AI/하네스/하네스.md",
+    "3. Resource/개발/AI/하네스/초기 계획.md",
+    "3. Resource/개발/AI/챗봇 도전기/임베딩.md",
+    "3. Resource/개발/AI/챗봇 도전기/임베딩 모델 선정.md",
+    "3. Resource/개발/AI/챗봇 도전기/RAG 도입.md",
+    "3. Resource/개발/AI/클로드 코드(Claude Code) 토큰 관리 및 비용 최적화.md",
+    "2. Area/관리/학습 흐름.canvas",
+    "2. Area/개발/복습/복습.base",
+    "2. Area/개발/전공 도서/독서.md",
+    "2. Area/개발/전공 도서/공룡책 채팅 프롬프트.md",
+    "2. Area/개발/업무/업무 학습.base",
+    "2. Area/개발/블로그/블로그.md",
+    "2. Area/개발/블로그/블로그.base",
+    "2. Area/관리/운영 규칙.md",
+    "2. Area/자기개발/지도.canvas",
+    "2. Area/개발/전공 도서/독서.base",
     "3. Resource/Git/assets/SVN/SVN-2.png",
     "3. Resource/Git/assets/SVN/SVN-1.png",
     "3. Resource/Project Management/Jira/assets/About Use Jira/About Use Jira-2.png",
     "3. Resource/Project Management/Jira/assets/About Use Jira/About Use Jira-1.png",
     "무제.canvas",
-    "Daily/2026/12",
-    "1. Project/흠",
-    "1. Project/취업 준비/포스트매스 면접 준비/질문",
     "Repository/02 실행 계획서.png",
     "Repository/03 기술 설계서.png",
     "Repository/9주차 - Tree-19.png",

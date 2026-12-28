@@ -5,6 +5,7 @@
 tags:
   - 예외처리
   - AOP
+  - 요청처리
 ---
 # @ControllerAdvice의 적용 범위와 예외 처리의 경계선
 

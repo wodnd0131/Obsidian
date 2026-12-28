@@ -4,6 +4,7 @@
 상태: 완료
 tags:
   - SpringBoot
+  - DI
 ---
 ## 한 줄 핵심
 

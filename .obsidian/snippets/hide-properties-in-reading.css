@@ -1,3 +1,7 @@
-/* 읽기 모드에서는 속성 칸을 숨기고, 편집 모드에서만 보여준다 */
-.markdown-reading-view .metadata-container,
-.markdown-preview-view .metadata-container { display: none !important; }
+/* 읽기 모드에서는 속성 칸을 숨기고 태그만 보여준다. 태그를 누르면 같은 태그의 글을 찾는다 */
+.markdown-reading-view .metadata-container .metadata-property:not([data-property-key="tags"]),
+.markdown-reading-view .metadata-container .metadata-add-button,
+.markdown-reading-view .metadata-container .metadata-properties-heading,
+.markdown-reading-view .metadata-container .metadata-property-key,
+.markdown-reading-view .metadata-container .multi-select-pill-remove-button { display: none !important; }
+.markdown-reading-view .metadata-container { border: none; padding: 0; margin-bottom: 1em; background: none; }

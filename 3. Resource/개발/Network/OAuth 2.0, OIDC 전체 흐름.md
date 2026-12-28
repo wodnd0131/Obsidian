@@ -4,6 +4,7 @@
 상태: 완료
 tags:
   - OAuth
+  - JWT
 ---
 # OAuth 2.0 / OIDC 전체 흐름
 

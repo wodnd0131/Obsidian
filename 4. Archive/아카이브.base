@@ -1,0 +1,36 @@
+filters:
+  and:
+    - file.inFolder("4. Archive")
+    - note["유형"] != "허브"
+    - note["유형"] != "색인"
+    - '!file.inFolder("Templates")'
+views:
+  - type: table
+    name: 전체
+    groupBy:
+      property: note.유형
+      direction: ASC
+    order:
+      - file.name
+      - note.주제
+      - file.tags
+  - type: table
+    name: 프로젝트
+    filters:
+      and:
+        - note["유형"] == "프로젝트"
+    groupBy:
+      property: note.주제
+      direction: ASC
+    order:
+      - file.name
+      - file.tags
+      - file.folder
+  - type: table
+    name: 취업 준비
+    filters:
+      and:
+        - note["유형"] == "커리어"
+    order:
+      - file.name
+      - file.tags

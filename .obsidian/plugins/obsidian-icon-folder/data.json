@@ -54,6 +54,5 @@
   "3. Resource/개발/JAVA": "FabJava",
   "3. Resource/개발/Network": "LiNetwork",
   "3. Resource/개발/Kafka": "SiApachekafka",
-  "3. Resource/개발/SpringBoot": "SiSpring",
-  "3. Resource/개발/AI": "SiRobotframework"
+  "3. Resource/개발/SpringBoot": "SiSpring"
 }

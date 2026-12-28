@@ -3,7 +3,6 @@
   "calendar",
   "obsidian-kanban",
   "obsidian-icon-folder",
-  "remember-cursor-position",
   "recent-files-obsidian",
   "obsidian-style-settings",
   "table-editor-obsidian",
@@ -15,5 +14,6 @@
   "homepage",
   "obsidian-spaced-repetition",
   "open-tab-settings",
-  "current-view"
+  "current-view",
+  "vault-auto-template"
 ]

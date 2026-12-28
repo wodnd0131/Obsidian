@@ -1,0 +1,14 @@
+filters:
+  and:
+    - '!note["주제"].isEmpty()'
+    - '!file.inFolder("Templates")'
+views:
+  - type: table
+    name: 주제별
+    groupBy:
+      property: note.주제
+      direction: ASC
+    order:
+      - file.name
+      - file.tags
+      - note.상태

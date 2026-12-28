@@ -5,6 +5,7 @@
 tags:
   - HTTP
   - API설계
+  - 캐시
 ---
 # REST API
 
