@@ -3,7 +3,7 @@
 
 ## 여담으로, 기업에서 나온 문제
 
-![[../../../Repository/9주차 - Tree.png]]
+![[assets/9주차 - Tree/9주차 - Tree-1.png]]
 1. 노드랑 서브 노드가 있다.
 
 좋은 노드 
@@ -54,28 +54,28 @@ Rooted tree - 트리긴 트리인데, 특수한 형태
 
 ### ex) 기출 문제에서 정의하는 트리를 본다면,
 
-![[../../../Repository/9주차 - Tree-1.png]]
+![[assets/9주차 - Tree/9주차 - Tree-2.png]]
 
-![[../../../Repository/9주차 - Tree-2.png]]
-![[../../../Repository/9주차 - Tree-3.png]]
+![[assets/9주차 - Tree/9주차 - Tree-3.png]]
+![[assets/9주차 - Tree/9주차 - Tree-4.png]]
 
 
 
 
 사이클이 없는 그래프? => 각각의 연결요소가 tree -> forest
 
-![[../../../Repository/9주차 - Tree-4.png]]
+![[assets/9주차 - Tree/9주차 - Tree-5.png]]
 
 ---
 ## Rooted Tree
-![[../../../Repository/9주차 - Tree-5.png]]
+![[assets/9주차 - Tree/9주차 - Tree-6.png]]
 
-![[../../../Repository/9주차 - Tree-6.png]]
+![[assets/9주차 - Tree/9주차 - Tree-7.png]]
 아무 정점 하나를 잡고 끄집어 올리면, 나오는 형태.
 처음부터 루트 정점이 있는 것은 아니다.
 
 
-![[../../../Repository/9주차 - Tree-7.png]]
+![[assets/9주차 - Tree/9주차 - Tree-8.png]]
 
 생긴 루트를 기준으로
 내 위론 부모, 아래론 자식, 옆은 형제.
@@ -98,7 +98,7 @@ Tree에서 구할 수 있는 것
 부모 && 깊이 등록 -> DFS로 반복
 DFS가 먼저 된다면, 일단 깊게 들어가버리니, 안에서부터 갱신하려해서 꼬여버린다.
 
-![[../../../Repository/9주차 - Tree-9.png]]
+![[assets/9주차 - Tree/9주차 - Tree-9.png]]
 
 기본은 위와 같은데, 응용하기가 어렵고, 중요함.
 1 2 3의 차이를 알아야함.
@@ -119,8 +119,8 @@ ex ) 1번이 2,3 뒤로 가도 되는가?
 어떤 것들이 같은 연결요소인지?
 가중치는 몇인지?
 
-![[../../../Repository/9주차 - Tree-10.png]]
-![[../../../Repository/9주차 - Tree-11.png]]
+![[assets/9주차 - Tree/9주차 - Tree-10.png]]
+![[assets/9주차 - Tree/9주차 - Tree-11.png]]
 
 내 자신에게 오는 간선이 있다고 시작
 
@@ -132,7 +132,7 @@ ex ) 1번이 2,3 뒤로 가도 되는가?
 
 3이랑 6을 합쳐라
 -> 1이랑 6을 합쳐라
-![[../../../Repository/9주차 - Tree-12.png]]
+![[assets/9주차 - Tree/9주차 - Tree-12.png]]
 
 합치는 건 같은 집합 여부를 말함.
 
@@ -149,12 +149,12 @@ union(a,b)
 >1. 구현이쉽거나
 >2. 라이브러리에 있음
 
-![[../../../Repository/9주차 - Tree-13.png]]
+![[assets/9주차 - Tree/9주차 - Tree-13.png]]
 
 최적화가 필요해도, 코드가 길어지진 않음
 
 치명적인 문제도 있음
-![[../../../Repository/9주차 - Tree-14.png]]
+![[assets/9주차 - Tree/9주차 - Tree-14.png]]
 유니온 했는데 위와 같이 되었다면,
 7번에서 루트까지 7번 올라가야한다. -> O(N)
 find를 자주해야하는 특성상, 너무 느리다.
@@ -172,12 +172,12 @@ find가 O(N)이라면, union도 O(N)  -> find를 두번하니까
 
 find 함수에서 parent[x] == x라면, 조기 return
 
-![[../../../Repository/9주차 - Tree-15.png]]
+![[assets/9주차 - Tree/9주차 - Tree-15.png]]
 
 위와 같이 경로를 통해서 올라간다.
 경로 상에 있던 모든 것들은 항상 1을 호출하게 된다.
 3,4,7 을 모두 돌 필요 없이 중간 간선을 다 지워주겠다.
-![[../../../Repository/9주차 - Tree-16.png]]
+![[assets/9주차 - Tree/9주차 - Tree-16.png]]
 
 루트에 직접 연결하기.
 
@@ -185,7 +185,7 @@ find 함수에서 parent[x] == x라면, 조기 return
 한번은 O(N)이 나올 순 있지만
 amoritized O(logN)
 ㄴ분할상환한다.
-![[../../../Repository/9주차 - Tree-17.png]]
+![[assets/9주차 - Tree/9주차 - Tree-17.png]]
 
 어떻게 이게 O(1) 인가?
 
@@ -204,7 +204,7 @@ random access 메모리에 연속적으로 잇어야가능
 
 연산횟수 : 5(처음) + 복사(5개) + 추가(1개) =11
 -> 추가하는 연산이 점점 줄어든다.
-![[../../../Repository/9주차 - Tree-18.png]]
+![[assets/9주차 - Tree/9주차 - Tree-18.png]]
 
 이 연산을 다 더해봤자 그 다음수인 320 번 보다 더 적다.
 한번 한번이 O(N)일 수 있으나,
@@ -237,7 +237,7 @@ random access 메모리에 연속적으로 잇어야가능
 
 리스트로 구현한다고 할 때
 
-![[../../../Repository/9주차 - Tree-19.png]]
+![[assets/9주차 - Tree/9주차 - Tree-19.png]]
 
 더 작은 쪽을 큰쪽으로 옮기는게 조금이라도 더 빠르지 않을까?
 -> 1에 2,3 더하기 보단, {2,3}에 1만 더하기
@@ -270,7 +270,7 @@ find의 시간 복잡도는 트리의 깊이로 결정된다.
 더하는 쪽 = 루트가 바뀌는 트리
 
 즉, 최대 높이를 유지하여 find의 시간 복잡도를 유지
-![[../../../Repository/9주차 - Tree-20.png]]
+![[assets/9주차 - Tree/9주차 - Tree-20.png]]
 
 이러면 log n
 

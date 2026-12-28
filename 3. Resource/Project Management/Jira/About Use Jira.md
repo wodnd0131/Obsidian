@@ -1,4 +1,4 @@
-![[../../../Repository/Pasted image 20260416104822.png]]
+![[assets/About Use Jira/About Use Jira-1.png]]
 # 요약
 
 **이슈 계층** — Epic(큰 목표) → Story(기능 단위) → Task/Bug/하위 작업 순으로 쪼개는 거예요. 스터디로 치면 "바킹독 알고리즘 완주"가 Epic, "배열 강의 학습"이 Story, "예제 코드 Java 변환"이 Task가 되는 식이에요.
@@ -56,7 +56,7 @@ Jira에서 모든 할 일은 **이슈(Issue)** 라는 단위로 관리돼요. �
 ---
 
 
-![[../../../Repository/Use Jira.png]]
+![[assets/About Use Jira/About Use Jira-2.png]]
 스터디 관점에서 특히 모를 만한 것들 짚어드리면:
 
 **당장 쓸만한 것** — 스토리 포인트를 각 하위 작업에 붙이면 Sprint 끝날 때 Velocity Chart가 자동으로 생겨요. "이번 주 12포인트 했네, 다음 주도 12포인트 목표로 잡자" 이런 식으로 페이스 관리가 돼요.
